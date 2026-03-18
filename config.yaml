@@ -1,0 +1,33 @@
+pipeline:
+  maas:
+    enabled: false
+
+  ocr_api:
+    api_host: localhost
+    api_port: 8080
+    model: mlx-community/GLM-OCR-bf16
+    api_path: /chat/completions
+    api_key: null
+    verify_ssl: false
+    connect_timeout: 30
+    request_timeout: 120
+
+  page_loader:
+    max_tokens: 8192
+    temperature: 0.01
+    top_p: 0.9
+    image_format: JPEG
+    min_pixels: 12544
+    max_pixels: 71372800
+    default_prompt: >
+      请仔细识别图片中的所有文字内容，包括代码、命令、输出等。
+      保持原有的格式和布局，准确输出每一个字符。
+      如果是代码或命令，请用代码块标记。
+
+  result_formatter:
+    output_format: both
+
+  enable_layout: false
+
+logging:
+  level: INFO

@@ -1,0 +1,25 @@
+# GLM-OCR SDK
+glmocr>=0.1.3
+
+# MLX-VLM for Apple Silicon
+mlx-vlm>=0.4.0
+
+# PyTorch (required by transformers)
+torch>=2.0.0
+
+# Transformers (latest version required)
+git+https://github.com/huggingface/transformers.git
+
+# Web Framework
+fastapi>=0.135.1
+uvicorn>=0.42.0
+python-multipart>=0.0.22
+
+# Image Processing
+Pillow>=12.1.0
+numpy>=1.26.0
+
+# Utilities
+PyYAML>=6.0.0
+requests>=2.32.0
+pydantic>=2.12.0
